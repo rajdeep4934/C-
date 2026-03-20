@@ -1,41 +1,38 @@
 #include<iostream>
 using namespace std;
 class temp
- {
+{
     int z;
     static int y;
-
-    public:
-    temp ();
-    void show ();
-    void display ();
+public:
+    temp();
+    void show();
+    void display();
 };
-int x , y; 
-int temp :: y;
-void  show()
+int x;
+int temp::y;
+void temp::show()
 {
     y++;
 }
-temp :: temp ()
-
+temp::temp ()
 {
-    int z = 200;
-    x = 100;
-    cout<<"value of z is"<<z<<endl;
-
+    int z=200;
+    x=100;
+    cout<<"Value of z is"<<z<<endl;
 }
-void temp ::display ()
+void temp::display()
 {
-    cout<<"value of x is  "<<x<<endl;
-    cout<<"value of y is  "<<y<<endl;
+    int z;
+    x=100;
+    cout<<"Value of x is "<<x<<endl;
+    cout<<"Value of y is "<<y<<endl;
 }
-int main ()
+int main()
 {
     temp t;
-    t.show ();
-    t.show ();
-    t.display ();
-    cout<<"size of (t)";
-    return 0;
-
+    t.show();
+    t.show();
+    t.display();
+    cout<<sizeof(t);
 }
